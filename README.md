@@ -90,6 +90,7 @@ CVPR 2025, [Paper](https://arxiv.org/pdf/2405.21075.pdf), [Project](https://vide
 | [**GLM-5.4: Toward Generalized Coding with Our First Loop Transformer**](https://z.ai/blog/glm-5.4) | Blog | 2026-11-23 | - | - |
 | [**Qwen4-Max: Your New Teammate Has Arrived**](https://qwen.ai/blog?id=qwen4-max) | Blog | 2026-11-16 | - | - |
 | [**Gemini 4 Carbon: our next frontier model**](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/) | Blog | 2026-10-28 | - | - |
+| [**Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model**](https://arxiv.org/abs/2610.32177) | arXiv | 2026-10-23 | [GitHub](https://github.com/neuroailab/psi-0.6) | [Project](https://neuroailab.github.io/psi-website/blog/psi-0-6.html) |
 | [**Gemini 4 Argon: our next era of frontier intelligence**](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/) | Blog | 2026-09-30 | - | - | 
 | [**Qwen3.8-Omni-Flash: Omni Senses. Agentic Delivery.**](https://qwen.ai/blog?id=qwen3.8-omni-flash) | Blog | 2026-09-18 | - | - | 
 | [**GPT-6 Astra: A new generation of intelligence**](https://openai.com/index/gpt-6-astra/) | Blog | 2026-09-04 | - | - |
