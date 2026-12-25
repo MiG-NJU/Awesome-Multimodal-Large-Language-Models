@@ -15,8 +15,7 @@
 <a href="https://mmaihot.com/en"><img src="https://github.com/user-attachments/assets/7487c294-15ab-4a6d-a566-6407d7e1da9f" alt="Website · mmaihot.com"></a>
 
 
-The website is available in **English** and **Chinese**. This repository archives digests, papers and citations by date for offline search and use with agents.
-
+The website is available in [**English**](https://mmaihot.com/en) and [**Chinese**](https://mmaihot.com/zh). This repository archives digests, papers and citations by date for offline search and use with agents.
 
 </p>
 
