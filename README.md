@@ -6,7 +6,7 @@
 
 ## ✨ Highlights of NJU-MiG
 
-<h1 align="center">[Multimodal AI&nbsp;HOT&nbsp;Hub](https://mmaihot.com/zh)</h1>
+<h1 align="center"> [Multimodal AI HOT](https://mmaihot.com/zh) </h1>
 
 <p align="center"><strong>A daily digest of multimodal AI news, papers and open-source releases.</strong></p>
 
