@@ -4,7 +4,7 @@
     <img src="./images/mig_logo.png" width="90%" height="90%">
 </p>
 
-## ✨ Highlights of NJU-MiG
+---
 
 <h1 align="center"> Multimodal AI HOT </h1>
 
