@@ -44,6 +44,7 @@ The website is available in [**English**](https://mmaihot.com/en) and [**Chinese
 ## Multimodal Instruction Tuning (& Latest Works)
 |  Title  |   Venue  |   Date   |   Code   |   Demo   |
 |:--------|:--------:|:--------:|:--------:|:--------:|
+| ![Star](https://img.shields.io/github/stars/MiG-NJU/MiniSkydive.svg?style=social&label=Star) <br> [**MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction**](https://arxiv.org/pdf/2612.35593) <br> | arXiv | 2026-12-21 | [Github](https://github.com/MiG-NJU/MiniSkydive) | [Demo](https://miniskydive.github.io/#demo) |
 | [**Introducing GPT‑6.3 Astra**](https://openai.com/index/introducing-gpt-6-3-astra/) | Blog | 2026-12-13 | - | - |
 | [**MiniMax-M4: Scaling Model Intelligence Under Compute Constraints**](https://arxiv.org/pdf/2612.11484) | MiniMax | 2026-12-07 | - | - |
 | [**Introducing Gemini 4 Live and Gemini 4 Live Translate**](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) | Blog | 2026-12-02 | - | - |
